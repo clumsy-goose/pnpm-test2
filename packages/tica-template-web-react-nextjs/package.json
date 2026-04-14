@@ -1,0 +1,41 @@
+{
+  "name": "@tencent/tica-template-web-react-nextjs",
+  "version": "1.0.0",
+  "description": "next.js模版",
+  "author": "jimwzhou",
+  "contributors": [],
+  "scripts": {
+    "build": "next build --webpack",
+    "deploy:prerelease": "NEXT_PUBLIC_ENV=prerelease edgeone pages deploy",
+    "deploy:preview": "NEXT_PUBLIC_ENV=preview edgeone pages deploy",
+    "deploy:production": "NEXT_PUBLIC_ENV=production edgeone pages deploy",
+    "deploy:test": "NEXT_PUBLIC_ENV=test edgeone pages deploy",
+    "dev": "NEXT_PUBLIC_ENV=test next dev --webpack -p 4000",
+    "start": "next start",
+    "analyze-trace": "node scripts/analyze-trace.js"
+  },
+  "dependencies": {
+    "@tencent/edgeone": "1.4.4",
+    "@tencent/galileo-node-sdk": "0.3.8",
+    "@tencent/galileo-semantic-conventions": "^0.2.0",
+    "ahooks": "3.7.11",
+    "axios": "1.13.5",
+    "common": "workspace:*",
+    "next": "16.0.6",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "xss": "1.0.14"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "17.0.53",
+    "@types/react-dom": "17.0.19",
+    "css-loader": "7.1.2",
+    "less": "4.2.0",
+    "less-loader": "12.3.0",
+    "mini-css-extract-plugin": "2.9.2",
+    "null-loader": "4.0.1",
+    "postcss-loader": "8.2.0",
+    "postcss-pxtorem": "6.1.0"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "name": "camp-web-react",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "license": "ISC",
+  "author": "tencent",
+  "main": "index.js",
+  "scripts": {
+    "create": "node scripts/create.js",
+    "deploy": "camp deploy",
+    "fix": "eslint --fix packages/**/*.{js,jsx}",
+    "init": "pnpm i",
+    "lint": "eslint packages/**/*.{js,jsx}",
+    "lint:count": "node ./scripts/lint.js",
+    "mock": "camp mock ./mock/apis",
+    "precommit": "chmod +x .husky/pre-commit && chmod +x .husky/prepare-commit-msg && node ./scripts/precommit.js ",
+    "prepare": "husky install",
+    "test": "jest --config jest.config.js",
+    "test:coverage": "jest --config jest.config.js",
+    "ws": "w2 stop && w2 start -p 8088 && w2 add --force"
+  },
+  "lint-staged": {
+    "packages/**/*.{js,jsx,ts,tsx}": [
+      "eslint"
+    ]
+  },
+  "dependencies": {
+    "@tencent/aegis-des": "^1.0.18",
+    "@tencent/camp-api": "1.0.5",
+    "@tencent/camp-jsbridge": "5.3.25",
+    "@tencent/camp-types-pb": "1.0.394",
+    "@tencent/camp-ui-rc": "3.3.26",
+    "@tencent/camp-ui-web": "1.0.11",
+    "@tencent/camp-web-request": "4.7.17",
+    "@tencent/tica": " 2.2.58",
+    "@tencent/tica-api": "1.4.11",
+    "@tencent/tica-report": "0.1.11",
+    "@tencent/tica-request": " 0.1.10",
+    "@types/react": "^16.3.1",
+    "@types/react-dom": "^16.3.1",
+    "@types/react-router-dom": "^5.0.0",
+    "classnames": "^2.3.1",
+    "minimist": "^1.2.6",
+    "next": "16.0.6",
+    "request-promise": "^4.2.6",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "7.22.17",
+    "@babel/preset-env": "7.22.15",
+    "@tencent/browserslist-config-camp": "^0.0.1",
+    "@tencent/camp-cli": "2.2.24",
+    "@tencent/eslint-config-tica": "1.1.26",
+    "@tencent/tica-cli": "1.2.30",
+    "@tencent/tica-cli-deploy": "^0.1.0",
+    "@tencent/tica-project": "1.0.1",
+    "@types/jest": "^29.2.0",
+    "@types/node": "^12.0.0",
+    "colors": "^1.4.0",
+    "cross-env": "7.0.3",
+    "eslint": "^9.22.0",
+    "git-branch-is": "^4.0.0",
+    "husky": "^9.1.7",
+    "jest": "^28.1.0",
+    "jsdom": "^22.1.0",
+    "lint-staged": "^13.0.3",
+    "lodash": "^4.17.21",
+    "tailwindcss": "^3.4.19",
+    "terser": "^5.17.6",
+    "ts-jest": "^29.0.3",
+    "typescript": "5.6.3"
+  },
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": "=20.19.5",
+    "pnpm": "=9.15.9"
+  },
+  "pnpm": {
+    "overrides": {
+      "@tencent/aegis-core-sdk-v2": "2.5.55",
+      "@tencent/tica-ui>react": "17.0.2",
+      "@tencent/tica-ui>react-dom": "17.0.2",
+      "@types/react": "17.0.53",
+      "@types/react-dom": "17.0.19",
+      "battle-prophet-next16>@types/react": "17.0.53",
+      "battle-prophet-next16>@types/react-dom": "17.0.19",
+      "battle-prophet-next16>react": "19.2.0",
+      "battle-prophet-next16>react-dom": "19.2.0",
+      "eslint": "^9.22.0",
+      "gesto": "1.19.4",
+      "hero-change-history-next16>@types/react": "17.0.53",
+      "hero-change-history-next16>@types/react-dom": "17.0.19",
+      "hero-change-history-next16>react": "19.2.0",
+      "hero-change-history-next16>react-dom": "19.2.0",
+      "camp-web-react>react": "17.0.2",
+      "camp-web-react>react-dom": "17.0.2"
+    }
+  }
+}

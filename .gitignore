@@ -1,0 +1,4 @@
+node_modules
+.next
+.edgeone/
+pnpm-lock.yaml

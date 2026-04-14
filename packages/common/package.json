@@ -1,0 +1,7 @@
+{
+  "name": "common",
+  "version": "1.0.0",
+  "description": "公共工具模块",
+  "main": "index.js",
+  "license": "ISC"
+}
